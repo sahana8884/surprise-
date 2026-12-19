@@ -1,3 +1,144 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For Aashu ❤️</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;text-align:center;
+ font-family:Arial,sans-serif;
+ background:linear-gradient(135deg,#ffb6d1,#ffe5ed);
+ color:#a51b55;
+}
+.page{
+ display:none;min-height:100vh;
+ padding:65px 20px 30px;
+ align-items:center;justify-content:center;
+ flex-direction:column;
+}
+.page.active{display:flex}
+.card{
+ background:#fff9fc;
+ padding:28px 20px;
+ border-radius:28px;
+ max-width:440px;width:100%;
+ box-shadow:0 8px 30px #d77a9a55;
+}
+h1{font-size:30px}
+p{line-height:1.8;font-size:17px}
+button{
+ background:#ff4f91;color:white;
+ border:0;border-radius:30px;
+ padding:14px 23px;
+ margin:9px;font-size:16px;
+ cursor:pointer;
+}
+.heart{font-size:55px;animation:beat 1s infinite alternate}
+@keyframes beat{to{transform:scale(1.2)}}
+.small{font-size:13px}
+</style>
+</head>
+<body>
+
+<section class="page active" id="p1">
+<div class="card">
+<div class="heart">💗</div>
+<h1>Heyyy Aashu!</h1>
+<p>Someone has prepared something special for you.</p>
+<p>But you have to unlock all the surprises!</p>
+<button onclick="go(2)">Let's begin 🥹</button>
+</div>
+</section>
+
+<section class="page" id="p2">
+<div class="card">
+<h1>💌 A letter for you</h1>
+<p>My dear Bubu,</p>
+<p>You came into my life and made ordinary moments feel special. I might not always say everything perfectly, but you hold a very special place in my heart.</p>
+<p>Thank you for being my person. ❤️</p>
+<button onclick="go(3)">Next surprise ➜</button>
+</div>
+</section>
+
+<section class="page" id="p3">
+<div class="card">
+<h1>💕 10 reasons I love you</h1>
+<p>1. Your smile 😘</p>
+<p>2. Your cute little talks</p>
+<p>3. The way you make me laugh</p>
+<p>4. Your presence</p>
+<p>5. Your hugs 🫂</p>
+<p>6. Your voice</p>
+<p>7. Your silly behaviour</p>
+<p>8. Your care</p>
+<p>9. Our memories</p>
+<p>10. Simply because you're YOU ❤️</p>
+<button onclick="go(4)">One more! 🎁</button>
+</div>
+</section>
+
+<section class="page" id="p4">
+<div class="card">
+<div class="heart">🎁</div>
+<h1>A gift for you!</h1>
+<p>Tap the gift to unlock a little happiness.</p>
+<button onclick="this.innerHTML='🎉 Surprise! You are my favourite gift ❤️';this.disabled=true">
+OPEN GIFT 🎀
+</button>
+<br>
+<button onclick="go(5)">Continue ➜</button>
+</div>
+</section>
+
+<section class="page" id="p5">
+<div class="card">
+<h1>😏 Little love quiz</h1>
+<p>Who is the cutest person in this world?</p>
+<button onclick="document.getElementById('answer').innerHTML='Correct answer! It's YOU, Aashu 😂❤️'">
+Me 😎
+</button>
+<button onclick="document.getElementById('answer').innerHTML='Wrong! It's definitely YOU, Bubu 😭💕'">
+Someone else
+</button>
+<p id="answer"></p>
+<button onclick="go(6)">Next surprise ➜</button>
+</div>
+</section>
+
+<section class="page" id="p6">
+<div class="card">
+<h1>🥹 Our little world</h1>
+<div class="heart">🫂</div>
+<p>More laughs, more memories, more silly fights, more forgiveness and countless beautiful moments.</p>
+<p>I hope we keep making beautiful memories together.</p>
+<button onclick="go(7)">Open the final surprise ❤️</button>
+</div>
+</section>
+
+<section class="page" id="p7">
+<div class="card">
+<div class="heart">❤️</div>
+<h1>My BUBU!</h1>
+<p>If you reached this page, you unlocked every surprise!</p>
+<h2>I LOVE YOU AASHU 🥹</h2>
+<p>You're my favourite notification, my favourite smile and one of my happiest reasons.</p>
+<p>Sending you unlimited kisses 😘😘😘</p>
+<h1>FOREVER SPECIAL 💗</h1>
+<button onclick="go(1)">Replay all surprises 🔄</button>
+</div>
+</section>
+
+<script>
+function go(n){
+ document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+ document.getElementById('p'+n).classList.add('active');
+ window.scrollTo(0,0);
+}
+</script>
+</body>
+</html>
 <!DOCTYPE html>
 <html>
 <head>
